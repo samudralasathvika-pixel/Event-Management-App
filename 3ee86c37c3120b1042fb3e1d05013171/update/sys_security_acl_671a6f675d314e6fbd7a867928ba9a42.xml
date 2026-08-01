@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl">
+  <sys_security_acl action="INSERT_OR_UPDATE">
+    <sys_id>671a6f675d314e6fbd7a867928ba9a42</sys_id>
+    <sys_scope display_value="x_2184106_event_0">3ee86c37c3120b1042fb3e1d05013171</sys_scope>
+    <sys_update_name>sys_security_acl_671a6f675d314e6fbd7a867928ba9a42</sys_update_name>
+    <active>true</active>
+    <admin_overrides>true</admin_overrides>
+    <advanced>false</advanced>
+    <applies_to/>
+    <condition>state=1000</condition>
+    <decision_type>allow</decision_type>
+    <description>Allow write access to event records only when state is draft</description>
+    <local_or_existing>Local</local_or_existing>
+    <name>x_2184106_event_0_events</name>
+    <operation>write</operation>
+    <script/>
+    <security_attribute/>
+    <type>record</type>
+  </sys_security_acl>
+</record_update>
