@@ -1,20 +1,31 @@
 <?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl">
-  <sys_security_acl action="INSERT_OR_UPDATE">
-    <sys_id>671a6f675d314e6fbd7a867928ba9a42</sys_id>
-    <sys_scope display_value="x_2184106_event_0">3ee86c37c3120b1042fb3e1d05013171</sys_scope>
-    <sys_update_name>sys_security_acl_671a6f675d314e6fbd7a867928ba9a42</sys_update_name>
-    <active>true</active>
-    <admin_overrides>true</admin_overrides>
-    <advanced>false</advanced>
-    <applies_to/>
-    <condition>state=1000</condition>
-    <decision_type>allow</decision_type>
-    <description>Allow write access to event records only when state is draft</description>
-    <local_or_existing>Local</local_or_existing>
-    <name>x_2184106_event_0_events</name>
-    <operation>write</operation>
-    <script/>
-    <security_attribute/>
-    <type>record</type>
-  </sys_security_acl>
+    <sys_security_acl action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <admin_overrides>true</admin_overrides>
+        <advanced>false</advanced>
+        <applies_to/>
+        <condition table="x_2184106_event_0_events">state=1000<item display_value="draft" endquery="false" field="state" goto="false" newquery="false" operator="=" or="false" value="1000"/>
+        </condition>
+        <controlled_by_refs/>
+        <decision_type>allow</decision_type>
+        <description>Allow write access to event records only when state is draft</description>
+        <local_or_existing>Local</local_or_existing>
+        <name>x_2184106_event_0_events</name>
+        <operation display_value="write">write</operation>
+        <script/>
+        <security_attribute/>
+        <sys_class_name>sys_security_acl</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-08-01 06:37:19</sys_created_on>
+        <sys_id>671a6f675d314e6fbd7a867928ba9a42</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_2184106_event_0_events</sys_name>
+        <sys_package display_value="Event Management" source="x_2184106_event_0">3ee86c37c3120b1042fb3e1d05013171</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Event Management">3ee86c37c3120b1042fb3e1d05013171</sys_scope>
+        <sys_update_name>sys_security_acl_671a6f675d314e6fbd7a867928ba9a42</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-08-01 06:37:19</sys_updated_on>
+        <type display_value="record">record</type>
+    </sys_security_acl>
 </record_update>
