@@ -31,7 +31,40 @@
     <name>Publish</name>
     <onclick/>
     <order>100</order>
-    <script><![CDATA[Symbol(Now.UNRESOLVED)]]></script>
+    <script><![CDATA[(function publishEvent() {
+    var errors = [];
+
+    // Validate required fields before publishing
+    if (!current.getValue('short_description')) {
+        errors.push('Short Description is required');
+    }
+
+    if (!current.getValue('event_name')) {
+        errors.push('Event Name is required');
+    }
+
+    if (!current.getValue('event_type')) {
+        errors.push('Event Type is required');
+    }
+
+    if (!current.getValue('description')) {
+        errors.push('Description is required');
+    }
+
+    // If validation errors exist, abort and display messages
+    if (errors.length > 0) {
+        for (var i = 0; i < errors.length; i++) {
+            gs.addErrorMessage(errors[i]);
+        }
+        current.setAbortAction(true);
+        return;
+    }
+
+    // All validations passed - transition state to pending approval
+    current.state = '1001';
+    current.update();
+    gs.addInfoMessage('Event has been submitted for approval');
+})();]]></script>
     <show_insert>true</show_insert>
     <show_multiple_update>false</show_multiple_update>
     <show_query>false</show_query>
