@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="6bc9a8b7c3120b1042fb3e1d050131a2" extends="task" label="Events" max_length="40" name="x_2184106_event_0_events" type="collection">
+        <element label="Department" max_length="32" name="department" reference="cmn_department" type="reference"/>
+        <element choice="3" label="Event type" max_length="40" name="event_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Code Challenges" sequence="2" value="3"/>
+                <element inactive_on_update="false" label="Workshop" sequence="1" value="2"/>
+                <element inactive_on_update="false" label="Hackathon" sequence="0" value="1"/>
+            </choice>
+        </element>
+        <element label="Student Coordinators" max_length="40" name="student_coordinators" type="glide_list"/>
+        <element label="Event name" max_length="40" name="event_name" type="string"/>
+    </element>
+</database>

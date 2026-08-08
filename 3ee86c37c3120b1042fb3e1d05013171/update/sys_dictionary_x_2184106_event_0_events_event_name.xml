@@ -48,7 +48,6 @@
         <sys_class_name>sys_dictionary</sys_class_name>
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-08-01 06:15:47</sys_created_on>
-        <sys_id>fbc5cd37c3160b1042fb3e1d050131af</sys_id>
         <sys_name>Event name</sys_name>
         <sys_package display_value="Event Management" source="x_2184106_event_0">3ee86c37c3120b1042fb3e1d05013171</sys_package>
         <sys_policy/>
